@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>The Forge</title>
+    <link rel="shortcut icon" href="static/img/logo.png" type="image/x-icon" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&family=Playfair+Display:wght@700&display=swap"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <main>
+      <section class="header">
+        <nav class="navBar">
+          <div class="nav_logo">THE FORGE</div>
+          <ul class="navbar_menu">
+            <li class="navbar_items"><a href="index.html">HOME</a></li>
+            <li class="navbar_items"><a href="program.html">PROGRAMS</a></li>
+            <li class="navbar_items"><a href="FAQ.html">FAQ</a></li>
+            <li class="navbar_items"><a href="about.html">ABOUT</a></li>
+            <li class="navbar_items"><a href="contact.html">CONTACT</a></li>
+          </ul>
+          <a href="#" class="nav__hamburger">
+            <span class="nav__hamburger__line"></span>
+            <span class="nav__hamburger__line"></span>
+            <span class="nav__hamburger__line"></span>
+          </a>
+        </nav>
+        <div
+          id="menu-message"
+          style="text-align: right; font-size: 2rem; margin-top: 0"
+        ></div>
+      </section>
+
+      <section id="contact" class="contact section">
+        <div class="container contact-inner">
+          <header class="section-head">
+            <h2>YOUR FITNESS <span class="accent30"> CAREER STARTS HERE.</span></h2>
+            <p>Tell us your goal. We’ll map your first 4 weeks—free.</p>
+          </header>
+
+          <form
+            class="form"
+            action="https://formspree.io/f/xgvnywog"
+            method="POST"
+          >
+            <div class="grid form-grid">
+              <label>
+                <span>Name</span>
+                <input
+                  type="text"
+                  name="name"
+                  placeholder="Full name"
+                  required
+                />
+              </label>
+              <label>
+                <span>Email</span>
+                <input
+                  type="email"
+                  name="email"
+                  placeholder="you@example.com"
+                  required
+                />
+              </label>
+              <label>
+                <span>Phone</span>
+                <input type="tel" name="phone" placeholder="+234" />
+              </label>
+              <label>
+                <span>Goal</span>
+                <select name="goal">
+                  <option>Fat loss</option>
+                  <option>Build muscle</option>
+                  <option>General fitness</option>
+                  <option>Rehab / mobility</option>
+                </select>
+              </label>
+            </div>
+            <label class="full">
+              <span>Anything we should know?</span>
+              <textarea
+                name="message"
+                rows="4"
+                placeholder="Injuries, schedule, preferences…"
+              ></textarea>
+            </label>
+            <button class="btn btn--primary" type="submit">
+              SUBMIT
+            </button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="foot1">
+        <h3 class="foot-head">THE <span class="accent30">FORGE</span></h3>
+        <p class="foot-bod">
+          At The Forge Gym, we believe strength is built, not given. Whether
+          you’re stepping into the gym for the first time or pushing toward
+          elite performance, our team is here to guide you every step of the
+          way. From state-of-the-art equipment and expert trainers to dynamic
+          classes and personal coaching, The Forge is where bodies are
+          transformed and minds are sharpened.
+          <br />
+          © 2025 Speed Auto.
+        </p>
+        <div class="foot-icons">
+          <i class="fa-brands fa-instagram"></i>
+          <i class="fa-brands fa-facebook"></i>
+          <i class="fa-brands fa-linkedin"></i>
+          <i class="fa-brands fa-x-twitter"></i>
+        </div>
+      </div>
+
+      <div class="foot2">
+        <h3 class="foot-head">Website Pages</h3>
+        <ul class="footer-list">
+          <li class="foot-link"><a href="index.html"> Home</a></li>
+          <li class="foot-link"><a href="program.html"> Programs</a></li>
+          <li class="foot-link"><a href="FAQ.html"> FAQ</a></li>
+          <li class="foot-link"><a href="about.html"> About</a></li>
+          <li class="foot-link"><a href="contact.html"> Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="foot3">
+        <h3 class="foot-head">Contact Us</h3>
+        <div class="contact-icon2">
+          <p><i class="fa-solid fa-phone"></i> +234 (906)-918-7339</p>
+          <p><i class="fa-solid fa-message"></i>hello@speedauto.co</p>
+          <p class="forgap"><i class="fa-solid fa-location-dot"></i>One</p>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
