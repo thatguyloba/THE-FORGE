@@ -441,12 +441,30 @@ html {
 }
 
 .coach-img2 {
-  background: url(static/img/coach2.jpeg) no-repeat center / cover;
+  background: url(static/img/trainer3.jpg) no-repeat center / cover;
   height: 40rem;
   width: 100%;
 }
 
 .coach-img3 {
+  background: url(static/img/trainer.jpg) no-repeat center / cover;
+  height: 40rem;
+  width: 100%;
+}
+
+.coach-img4 {
+  background: url(static/img/trainer2.jpg) no-repeat center / cover;
+  height: 40rem;
+  width: 100%;
+}
+
+.coach-img5 {
+  background: url(static/img/trainer4.jpg) no-repeat center / cover;
+  height: 40rem;
+  width: 100%;
+}
+
+.coach-img6 {
   background: url(static/img/coach3.jpg) no-repeat center / cover;
   height: 40rem;
   width: 100%;
