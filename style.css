@@ -655,6 +655,9 @@ html {
 
 .infoA {
   padding: 7.2rem 8rem;
+  @media (max-width:1121px) {
+    padding: 7.2rem 3rem;
+  }
 }
 
 .infoA1 {
