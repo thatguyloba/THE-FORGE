@@ -16,7 +16,7 @@
     <main class="about_main">
       <section class="header">
         <nav class="navBar">
-          <div class="nav_logo">THE FORGE</div>
+         <div class="nav_logo"><a href="index.html">THE FORGE</a></div>
           <ul class="navbar_menu">
             <li class="navbar_items"><a href="index.html">HOME</a></li>
             <li class="navbar_items"><a href="program.html">PROGRAMS</a></li>
@@ -24,11 +24,16 @@
             <li class="navbar_items"><a href="about.html">ABOUT</a></li>
             <li class="navbar_items"><a href="contact.html">CONTACT</a></li>
           </ul>
-          <a href="#" class="nav__hamburger">
-            <span class="nav__hamburger__line"></span>
-            <span class="nav__hamburger__line"></span>
-            <span class="nav__hamburger__line"></span>
-          </a>
+
+          <button id="toggleBtn" class="icon"></button>
+
+          <div id="hiddenBox" class="sec-cont">
+            <a href="index.html"><p>HOME</p></a>
+            <a href="program.html"><p>PROGRAMS</p></a>
+            <a href="FAQ.html"><p>FAQ</p></a>
+            <a href="about.html"><p>ABOUT</p></a>
+            <a href="contact.html"><p>CONTACT</p></a>
+          </div>
         </nav>
         <div
           id="menu-message"
@@ -170,5 +175,15 @@
     </footer>
 
     <script src="./about.js"></script>
+    <script src="/script.js"></script>
+    <script>
+      const btn = document.getElementById("toggleBtn");
+      const box = document.getElementById("hiddenBox");
+
+      btn.addEventListener("click", () => {
+        // This toggles the class "active" on and off each click
+        box.classList.toggle("active");
+      });
+    </script>
   </body>
 </html>

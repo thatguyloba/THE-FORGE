@@ -71,6 +71,11 @@ html {
   background: linear-gradient(90deg, var(--brand), var(--brand-2));
 }
 
+.nav_logo a{
+  text-decoration: none;
+  color: white;
+}
+
 .navbar_menu {
   display: flex;
   gap: 2.2rem;
