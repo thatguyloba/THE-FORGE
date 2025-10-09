@@ -64,6 +64,10 @@ html {
   background: linear-gradient(90deg, var(--brand), var(--brand-2));
 }
 
+.real-logo{
+  display: none;
+}
+
 .nav_logo a{
   text-decoration: none;
   color: white;
@@ -444,6 +448,12 @@ h1 {
     height: 4.5rem;
     width: 5rem;
     display: block;
+  }
+    .nav_logo{
+    display: none;
+  }
+  .real-logo{
+    display: flex;
   }
 }
 
