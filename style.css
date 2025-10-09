@@ -70,11 +70,11 @@ html {
   border-radius: 8px;
   background: linear-gradient(90deg, var(--brand), var(--brand-2));
 }
-.real-logo{
+.real-logo {
   display: none;
 }
 
-.nav_logo a{
+.nav_logo a {
   text-decoration: none;
   color: white;
 }
@@ -676,7 +676,7 @@ html {
 
 .infoA {
   padding: 7.2rem 8rem;
-  @media (max-width:1121px) {
+  @media (max-width: 1121px) {
     padding: 7.2rem 3rem;
   }
 }
@@ -830,8 +830,15 @@ textarea:focus {
   display: block;
   margin: 1.4rem 0;
 }
-.address {
-  color: #d7d9df;
+.iframe {
+  padding: 7.2rem 5rem;
+  background-color: var(--surface-2);
+  @media (max-width: 1113px) {
+    padding: 7.2rem 3rem;
+  }
+}
+iframe {
+  border-radius: 1rem 1rem 1rem 1rem;
 }
 
 .ABOUT-img-bg {
@@ -1070,10 +1077,10 @@ textarea:focus {
     width: 5rem;
     display: block;
   }
-  .nav_logo{
+  .nav_logo {
     display: none;
   }
-  .real-logo{
+  .real-logo {
     display: flex;
   }
 }
