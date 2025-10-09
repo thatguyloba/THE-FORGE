@@ -33,6 +33,7 @@ body {
   line-height: 1.55;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
 }
 
 html {
@@ -831,10 +832,10 @@ textarea:focus {
   margin: 1.4rem 0;
 }
 .iframe {
-  padding: 7.2rem 5rem;
+  padding: 5rem 5rem;
   background-color: var(--surface-2);
   @media (max-width: 1113px) {
-    padding: 7.2rem 3rem;
+    padding: 5rem 3rem;
   }
 }
 iframe {
