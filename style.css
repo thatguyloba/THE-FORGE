@@ -139,7 +139,7 @@ html {
 } */
 
 .sec-cont {
-  background-color: var(--brand-2);
+  background-color: black;
   padding: 2rem 3rem;
   border-radius: 1rem;
   position: absolute;
